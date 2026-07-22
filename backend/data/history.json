@@ -1,0 +1,40 @@
+[
+  {
+    "id": "49db25cd-5be5-49e0-97ee-9f22718ea00c",
+    "timestamp": "2026-07-22T11:54:50.986Z",
+    "imageUrl": "/uploads/8b0697b4-fc3d-41ff-b638-1031a774724d.jpeg",
+    "originalName": "WhatsApp Image 2026-07-20 at 21.05.16.jpeg",
+    "plantName": "Snake Plant (Sansevieria trifasciata 'Laurentii')",
+    "isHealthy": true,
+    "healthStatus": "The snake plant appears to be in overall good health. The leaves are firm, upright, and display vibrant green centers with distinct yellow margins. There are no visible signs of yellowing, rotting, or pest damage.",
+    "diagnoses": [],
+    "wateringSchedule": "Water every 2 to 3 weeks, allowing the soil to dry out completely between waterings. Reduce watering during the winter months.",
+    "sunlightRequirements": "Thrives in bright, indirect light, but can also adapt well to low light conditions and partial direct sun.",
+    "fertilizerSuggestions": "Apply a balanced, water-soluble houseplant fertilizer diluted to half strength once a month during the spring and summer growing season. Do not fertilize in winter.",
+    "careTips": [
+      "Ensure the pot has good drainage holes to prevent root rot.",
+      "Wipe the leaves clean with a damp cloth periodically to remove dust and help the plant photosynthesize.",
+      "Avoid overwatering, as snake plants are extremely drought-tolerant and prone to root rot in soggy soil.",
+      "Repot every 2 to 3 years in the spring when the roots become crowded."
+    ]
+  },
+  {
+    "id": "3207d674-c07f-4be8-9649-bafaf7a3d0e9",
+    "timestamp": "2026-07-21T14:24:24.314Z",
+    "imageUrl": "/uploads/e2c8ac90-ec3d-4dbe-b7ca-f15d5cb8d72d.jpeg",
+    "originalName": "WhatsApp Image 2026-07-20 at 21.05.16.jpeg",
+    "plantName": "Snake Plant (Dracaena trifasciata)",
+    "isHealthy": true,
+    "healthStatus": "The Snake Plant appears to be in excellent health. The leaves show strong vertical growth, vibrant green and yellow variegation, and no visible signs of chlorosis, necrosis, or pest damage. The plant is well-structured and appears to be thriving in its current environment.",
+    "diagnoses": [],
+    "wateringSchedule": "Water sparingly once every 2-4 weeks, allowing the soil to dry out completely between waterings. Always ensure the pot has drainage holes to prevent root rot.",
+    "sunlightRequirements": "Thrives in indirect, moderate to bright light but is highly adaptable to low-light conditions. Avoid harsh, direct afternoon sun which can scorch the leaves.",
+    "fertilizerSuggestions": "Use a balanced, all-purpose liquid houseplant fertilizer diluted to half-strength. Apply only once during the growing season (spring or summer).",
+    "careTips": [
+      "Wipe the leaves occasionally with a damp cloth to remove dust and improve photosynthesis.",
+      "Ensure the soil medium is well-draining, such as a cactus or succulent potting mix.",
+      "Avoid getting water in the center of the rosette, as this can encourage crown rot.",
+      "Repot only when the plant becomes root-bound, as these plants prefer to be somewhat crowded."
+    ]
+  }
+]
